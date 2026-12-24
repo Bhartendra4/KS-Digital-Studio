@@ -25,7 +25,7 @@ export default async function CaseStudy({ params }: { params: Promise<{ slug: st
       <section className="mx-auto max-w-[1440px] px-5 pb-8 md:px-10">
         <Reveal>
           <div className="relative h-64 overflow-hidden rounded-3xl md:h-96"
-            style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}55, transparent 60%), linear-gradient(160deg, #0A0A0A, #101010)` }}>
+            style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}55, transparent 60%), linear-gradient(160deg, #0E1428, #121A33)` }}>
             {p.image ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={p.image} alt={`${p.title} concept website`} className="absolute inset-0 h-full w-full object-cover object-top" />

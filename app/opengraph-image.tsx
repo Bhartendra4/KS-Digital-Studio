@@ -13,8 +13,8 @@ export default function OG() {
       <div
         style={{
           width: "100%", height: "100%", display: "flex", flexDirection: "column",
-          alignItems: "center", justifyContent: "center", background: "#0B0B0B", color: "white",
-          backgroundImage: "radial-gradient(60% 60% at 50% 40%, rgba(79,123,255,0.30), rgba(11,11,11,0))",
+          alignItems: "center", justifyContent: "center", background: "#0B1020", color: "white",
+          backgroundImage: "radial-gradient(60% 60% at 50% 40%, rgba(59,130,246,0.30), rgba(11,16,32,0))",
         }}
       >
         {/* "The Fold" mark + wordmark lockup */}
