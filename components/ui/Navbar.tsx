@@ -144,7 +144,7 @@ export default function Navbar() {
                 <a href={`tel:${site.phone.replace(/\s/g, "")}`} className="glass flex items-center justify-center gap-2 rounded-xl py-2.5 text-xs text-accent-blue" data-cursor>
                   <Phone className="h-4 w-4" /> Call
                 </a>
-                <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-xl bg-[#25D366] py-2.5 text-xs font-medium text-white" data-cursor>
+                <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-xl bg-[#25D366] py-2.5 text-xs font-medium text-snow" data-cursor>
                   WhatsApp
                 </a>
                 <a href={`mailto:${site.email}`} className="glass flex items-center justify-center gap-2 rounded-xl py-2.5 text-xs text-accent-cyan" data-cursor>

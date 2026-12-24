@@ -92,13 +92,13 @@ export default function HeroVideo({ className = "" }: { className?: string }) {
     >
       {/* soft blue spill behind the frame, so it sits in the page rather than on it */}
       <div
-        className={`pointer-events-none absolute -inset-6 rounded-[2rem] bg-[radial-gradient(60%_60%_at_50%_45%,rgba(79,123,255,0.28),rgba(7,10,20,0)_70%)] blur-xl transition-opacity duration-[1400ms] ${
+        className={`pointer-events-none absolute -inset-6 rounded-[2rem] bg-[radial-gradient(60%_60%_at_50%_45%,rgba(37,99,235,0.18),rgba(255,255,255,0)_70%)] blur-xl transition-opacity duration-[1400ms] ${
           playing ? "opacity-100" : "opacity-0"
         }`}
       />
 
       <div
-        className={`relative h-full w-full overflow-hidden rounded-2xl border border-white/10 bg-[#070A14] shadow-[0_40px_120px_-40px_rgba(79,123,255,0.55)] animate-hero-reveal`}
+        className={`relative h-full w-full overflow-hidden rounded-2xl border border-slate-200 bg-[#070A14] shadow-[0_40px_100px_-40px_rgba(15,23,42,0.45)] animate-hero-reveal`}
       >
         <video
           ref={videoRef}

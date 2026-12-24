@@ -19,7 +19,7 @@ export default function Portfolio({
   const Card = ({ p }: { p: (typeof portfolio)[number] }) => (
     <Tilt className="card-border group relative block h-72 overflow-hidden">
       <div className="absolute inset-0 opacity-70 transition-transform duration-700 group-hover:scale-110"
-        style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}44, transparent 60%), linear-gradient(160deg, #0A0E1C, #0E1324)` }} />
+        style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}44, transparent 60%), linear-gradient(160deg, #F8FAFC, #E2E8F0)` }} />
       {p.image ? (
         <>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -34,10 +34,10 @@ export default function Portfolio({
         <span className="w-fit rounded-full px-3 py-1 text-xs font-medium"
           style={{ background: `${p.accent}22`, color: p.accent }}>{p.tag} · Concept</span>
         <div>
-          <p className="text-xs uppercase tracking-widest text-white/55">{p.category}</p>
-          <h3 className="mt-1 flex items-center gap-2 font-display text-2xl font-semibold">{p.title}
+          <p className="text-xs uppercase tracking-widest text-snow/70">{p.category}</p>
+          <h3 className="mt-1 flex items-center gap-2 font-display text-2xl font-semibold text-snow">{p.title}
             <ArrowUpRight className="h-5 w-5 -translate-x-2 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" /></h3>
-          <p className="mt-2 max-h-0 overflow-hidden text-sm text-white/60 transition-all duration-500 group-hover:max-h-24">{p.desc}</p>
+          <p className="mt-2 max-h-0 overflow-hidden text-sm text-snow/80 transition-all duration-500 group-hover:max-h-24">{p.desc}</p>
         </div>
       </div>
     </Tilt>

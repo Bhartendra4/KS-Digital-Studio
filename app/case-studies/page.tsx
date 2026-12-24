@@ -20,7 +20,7 @@ export default function CaseStudiesPage() {
             <Reveal key={p.slug} delay={(i % 2) * 0.08}>
               <Link href={`/case-studies/${p.slug}`} className="card-border group relative block h-64 overflow-hidden" data-cursor>
                 <div className="absolute inset-0 opacity-70 transition-transform duration-700 group-hover:scale-110"
-                  style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}44, transparent 60%), linear-gradient(160deg, #0A0E1C, #0E1324)` }} />
+                  style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}44, transparent 60%), linear-gradient(160deg, #F8FAFC, #E2E8F0)` }} />
                 {p.image ? (
                   <>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -32,12 +32,12 @@ export default function CaseStudiesPage() {
                 <div className="relative flex h-full flex-col justify-between p-7">
                   <span className="w-fit rounded-full px-3 py-1 text-xs font-medium" style={{ background: `${p.accent}22`, color: p.accent }}>{p.category} · Concept / demo</span>
                   <div>
-                    <div className="flex flex-wrap gap-4 text-sm text-white/70">
+                    <div className="flex flex-wrap gap-4 text-sm text-snow/80">
                       {p.results.slice(0, 3).map((r) => (
-                        <span key={r.label}><b className="text-white">{r.value}</b> {r.label}</span>
+                        <span key={r.label}><b className="text-snow">{r.value}</b> {r.label}</span>
                       ))}
                     </div>
-                    <h3 className="mt-2 flex items-center gap-2 font-display text-2xl font-semibold">{p.title}
+                    <h3 className="mt-2 flex items-center gap-2 font-display text-2xl font-semibold text-snow">{p.title}
                       <ArrowUpRight className="h-5 w-5 -translate-x-2 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100" /></h3>
                   </div>
                 </div>

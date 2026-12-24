@@ -97,7 +97,7 @@ export default function Chatbot() {
     <aside aria-label="Chat assistant">
       <button onClick={() => setOpen((o) => !o)} data-cursor aria-label={open ? "Close chat" : "Chat with us"} aria-expanded={open}
         className="fixed bottom-6 left-6 z-[86] flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-accent-electric to-accent-purple shadow-[0_14px_40px_-12px_rgba(46,107,255,0.8)] transition-transform hover:scale-110">
-        {open ? <X className="h-6 w-6 text-white" /> : <Bot className="h-6 w-6 text-white" />}
+        {open ? <X className="h-6 w-6 text-snow" /> : <Bot className="h-6 w-6 text-snow" />}
       </button>
 
       <AnimatePresence>
@@ -115,7 +115,7 @@ export default function Chatbot() {
             <div ref={scroller} className="flex-1 space-y-3 overflow-y-auto p-4">
               {msgs.map((m, i) => (
                 <div key={i} className={`flex ${m.from === "user" ? "justify-end" : "justify-start"}`}>
-                  <div className={`max-w-[80%] rounded-2xl px-4 py-2.5 text-sm ${m.from === "user" ? "bg-gradient-to-br from-accent-electric to-accent-purple text-white" : "bg-white/5 text-white/85"}`}>{m.text}</div>
+                  <div className={`max-w-[80%] rounded-2xl px-4 py-2.5 text-sm ${m.from === "user" ? "bg-gradient-to-br from-accent-electric to-accent-purple text-snow" : "bg-white/5 text-white/85"}`}>{m.text}</div>
                 </div>
               ))}
 
@@ -131,7 +131,7 @@ export default function Chatbot() {
                 <div className="grid grid-cols-2 gap-2 pt-2">
                   <a href="/contact" className="btn-magnetic btn-primary justify-center text-xs" data-cursor><ArrowRight className="h-3.5 w-3.5" /> Start Project</a>
                   <a href={leadId ? `${site.bookingUrl}?lead=${leadId}` : site.bookingUrl} className="btn-magnetic btn-ghost justify-center text-xs" data-cursor><CalendarCheck className="h-3.5 w-3.5" /> Book Consultation</a>
-                  <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] py-2 text-xs font-medium text-white" data-cursor><MessageCircle className="h-3.5 w-3.5" /> WhatsApp</a>
+                  <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5 rounded-full bg-[#25D366] py-2 text-xs font-medium text-snow" data-cursor><MessageCircle className="h-3.5 w-3.5" /> WhatsApp</a>
                   <a href={`mailto:${site.email}`} className="btn-magnetic btn-ghost justify-center text-xs" data-cursor><Mail className="h-3.5 w-3.5" /> Email</a>
                 </div>
               )}

@@ -91,7 +91,7 @@ export default function PayGuardPage() {
         <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
           {plans.map((p) => (
             <div key={p.name} className={`card-border flex h-full flex-col p-7 ${p.hot ? "ring-1 ring-accent-blue/60" : ""}`}>
-              {p.hot && <span className="mb-3 w-fit rounded-full bg-accent-blue/20 px-3 py-1 text-xs font-semibold text-white">Most popular</span>}
+              {p.hot && <span className="mb-3 w-fit rounded-full bg-accent-blue/20 px-3 py-1 text-xs font-semibold text-snow">Most popular</span>}
               <h3 className="font-display text-xl font-semibold">{p.name}</h3>
               <p className="mt-1 text-sm text-white/65">{p.tag}</p>
               <div className="mt-5 font-display text-4xl font-semibold">{p.price}<span className="text-base font-normal text-white/60"> {p.per}</span></div>
