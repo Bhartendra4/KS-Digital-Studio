@@ -20,7 +20,7 @@ export default function Hero() {
       className="relative flex min-h-[100svh] items-center overflow-hidden pt-28 lg:pt-0"
     >
       <div className="pointer-events-none absolute inset-0 bg-radial-glow" />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-[linear-gradient(to_bottom,rgba(11,16,32,0),#0B1020_92%)]" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-[linear-gradient(to_bottom,rgba(7,10,20,0),#070A14_92%)]" />
 
       <div className="mx-auto grid w-full max-w-[1240px] items-center gap-10 px-5 md:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-6">
         {/* ---------------- LEFT: the message ---------------- */}

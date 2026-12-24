@@ -20,7 +20,7 @@ export default function CaseStudiesPage() {
             <Reveal key={p.slug} delay={(i % 2) * 0.08}>
               <Link href={`/case-studies/${p.slug}`} className="card-border group relative block h-64 overflow-hidden" data-cursor>
                 <div className="absolute inset-0 opacity-70 transition-transform duration-700 group-hover:scale-110"
-                  style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}44, transparent 60%), linear-gradient(160deg, #0E1428, #121A33)` }} />
+                  style={{ background: `radial-gradient(120% 120% at 30% 20%, ${p.accent}44, transparent 60%), linear-gradient(160deg, #0A0E1C, #0E1324)` }} />
                 {p.image ? (
                   <>
                     {/* eslint-disable-next-line @next/next/no-img-element */}

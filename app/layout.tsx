@@ -12,7 +12,7 @@ const space = Space_Grotesk({ subsets: ["latin"], variable: "--font-space", disp
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 export const viewport: Viewport = {
-  themeColor: "#0B1020",
+  themeColor: "#070A14",
   width: "device-width",
   initialScale: 1,
 };

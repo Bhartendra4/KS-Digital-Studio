@@ -11,13 +11,13 @@ const config: Config = {
     container: { center: true, padding: "1.25rem", screens: { "2xl": "1440px" } },
     extend: {
       colors: {
-        ink: { DEFAULT: "#0B1020", 900: "#0B1020", 800: "#0E1428", 700: "#121A33", 600: "#172040" },
-        card: "#121A33",
+        ink: { DEFAULT: "#070A14", 900: "#070A14", 800: "#0A0E1C", 700: "#0E1324", 600: "#131A30" },
+        card: "#0E1324",
         accent: {
-          blue: "#3B82F6",
-          electric: "#2563EB",
-          purple: "#6366F1",
-          cyan: "#22D3EE",
+          blue: "#4F7BFF",
+          electric: "#3559D6",
+          purple: "#4F5AC8",
+          cyan: "#8FA8FF",
         },
       },
       fontFamily: {
@@ -26,7 +26,7 @@ const config: Config = {
       },
       backgroundImage: {
         "radial-glow":
-          "radial-gradient(60% 60% at 50% 40%, rgba(59,130,246,0.18) 0%, rgba(11,16,32,0) 70%)",
+          "radial-gradient(60% 60% at 50% 40%, rgba(79,123,255,0.18) 0%, rgba(7,10,20,0) 70%)",
         "grid-lines":
           "linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
       },
