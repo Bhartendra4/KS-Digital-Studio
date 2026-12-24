@@ -30,7 +30,7 @@ export default function FloatingWidgets() {
         data-cursor aria-label="WhatsApp"
         className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] shadow-[0_10px_40px_-10px_rgba(37,211,102,0.8)] transition-transform hover:scale-110"
       >
-        <MessageCircle className="h-6 w-6 text-white" />
+        <MessageCircle className="h-6 w-6 text-snow" />
         <span className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/40" />
       </a>
       <AnimatePresence>

@@ -11,13 +11,17 @@ const config: Config = {
     container: { center: true, padding: "1.25rem", screens: { "2xl": "1440px" } },
     extend: {
       colors: {
-        ink: { DEFAULT: "#0F0D0B", 900: "#0F0D0B", 800: "#15120F", 700: "#1B1713", 600: "#221D18" },
-        card: "#1B1713",
+        ink: { DEFAULT: "#FFFFFF", 900: "#FFFFFF", 800: "#F8FAFC", 700: "#F1F5F9", 600: "#E2E8F0" },
+        card: "#FFFFFF",
+        // Light theme: "white" now means the main text colour (dark navy), so every
+        // text-white / border-white/10 / bg-white/5 flips to dark-on-light. Use "snow" for real white.
+        white: "#0F172A",
+        snow: "#FFFFFF",
         accent: {
-          blue: "#E3B868",      // champagne gold (main accent)
-          electric: "#CC5500",  // burnt amber
-          purple: "#9A5B2E",    // bronze / mocha
-          cyan: "#F4D9A0",      // light champagne
+          blue: "#2563EB",
+          electric: "#1D4ED8",
+          purple: "#4F46E5",
+          cyan: "#3B82F6",
         },
       },
       fontFamily: {
@@ -26,9 +30,9 @@ const config: Config = {
       },
       backgroundImage: {
         "radial-glow":
-          "radial-gradient(60% 60% at 50% 40%, rgba(227,184,104,0.16) 0%, rgba(11,11,11,0) 70%)",
+          "radial-gradient(60% 60% at 50% 40%, rgba(37,99,235,0.10) 0%, rgba(255,255,255,0) 70%)",
         "grid-lines":
-          "linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px)",
+          "linear-gradient(to right, rgba(15,23,42,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,23,42,0.05) 1px, transparent 1px)",
       },
       keyframes: {
         float: { "0%,100%": { transform: "translateY(0)" }, "50%": { transform: "translateY(-14px)" } },

@@ -34,7 +34,7 @@ export default function ContactPage() {
           </div>
           <div className="mt-6 overflow-hidden rounded-2xl border border-white/10">
             <iframe src={site.map} width="100%" height="240" loading="lazy" title="Map"
-              referrerPolicy="no-referrer-when-downgrade" style={{ filter: "invert(0.9) hue-rotate(180deg)" }} />
+              referrerPolicy="no-referrer-when-downgrade" />
           </div>
         </div>
         <ContactForm />

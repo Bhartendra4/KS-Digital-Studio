@@ -220,7 +220,7 @@ function AiAssistant() {
       <div className="mb-3 flex items-center gap-2"><Bot className="h-4 w-4 text-accent-cyan" /><span className="text-sm font-semibold">AI Sales Assistant</span></div>
       <div className="mb-3 max-h-64 space-y-2 overflow-auto">
         {log.map((m, i) => (
-          <div key={i} className={`rounded-xl px-3 py-2 text-xs ${m.from === "you" ? "ml-6 bg-gradient-to-br from-accent-electric to-accent-purple text-white" : "mr-4 bg-white/5 text-white/85"}`}>{m.text}</div>
+          <div key={i} className={`rounded-xl px-3 py-2 text-xs ${m.from === "you" ? "ml-6 bg-gradient-to-br from-accent-electric to-accent-purple text-snow" : "mr-4 bg-white/5 text-white/85"}`}>{m.text}</div>
         ))}
         {busy && <div className="mr-4 rounded-xl bg-white/5 px-3 py-2 text-xs text-white/40">Thinking…</div>}
       </div>
