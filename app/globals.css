@@ -148,3 +148,11 @@ body {
   background: linear-gradient(90deg, rgba(251,191,36,.9), rgba(251,191,36,0)); filter: blur(1px); box-shadow: 0 0 10px rgba(251,191,36,.7); }
 @media (prefers-reduced-motion: reduce) { .xmas-bulb, .xmas-greeting { animation: none; } .xmas-sleigh { display: none; } }
 @media print { .xmas-lights { display: none; } }
+
+/* New Year layer (components/fx/NewYear.tsx) */
+.ny-strip { background: linear-gradient(90deg, #F59E0B, #FDE68A, #2563EB, #FDE68A, #F59E0B); background-size: 200% 100%; animation: ny-shine 4s linear infinite; box-shadow: 0 0 12px rgba(245,158,11,.55); }
+@keyframes ny-shine { to { background-position: -200% 0; } }
+.ny-gold { background: linear-gradient(90deg, #B45309, #F59E0B, #B45309); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: ny-shine 3s linear infinite; }
+.ny-greeting { animation: xmas-in .6s cubic-bezier(.22,1,.36,1) both; }
+@media (prefers-reduced-motion: reduce) { .ny-strip, .ny-gold, .ny-greeting { animation: none; } }
+@media print { .ny-strip { display: none; } }

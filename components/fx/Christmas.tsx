@@ -11,7 +11,9 @@ const END = Date.parse("2026-12-27T00:00:00+05:30");
 
 function inSeason() {
   if (typeof window === "undefined") return false;
-  if (new URLSearchParams(window.location.search).has("xmas")) return true;
+  const q = new URLSearchParams(window.location.search);
+  if (q.has("ny")) return false; // previewing the New Year layer
+  if (q.has("xmas")) return true;
   const now = Date.now();
   return now >= START && now < END;
 }
