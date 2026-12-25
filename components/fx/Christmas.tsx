@@ -108,6 +108,21 @@ function Lights() {
   );
 }
 
+function Sleigh() {
+  // Santa's sleigh crosses the top of the page every 24 seconds.
+  return (
+    <div aria-hidden className="xmas-sleigh pointer-events-none fixed left-0 top-[150px] z-[71] whitespace-nowrap text-[26px] leading-none sm:top-[170px] sm:text-[34px]">
+      <span className="xmas-trail" />
+      <span className="inline-block">🦌</span>
+      <span className="ml-1 inline-block">🦌</span>
+      <span className="relative ml-1 inline-block">
+        <span className="absolute left-[0.38em] top-[-0.42em] text-[0.72em]">🎅</span>
+        <span className="relative inline-block -scale-x-100">🛷</span>
+      </span>
+    </div>
+  );
+}
+
 function Greeting() {
   const [show, setShow] = useState(false);
   useEffect(() => {
@@ -148,6 +163,7 @@ export default function Christmas() {
     <>
       <Lights />
       <Snow />
+      <Sleigh />
       <Greeting />
     </>
   );
