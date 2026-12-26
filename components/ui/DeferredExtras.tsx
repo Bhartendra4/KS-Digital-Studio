@@ -12,6 +12,7 @@ const CookieBanner = dynamic(() => import("@/components/ui/CookieBanner"), { ssr
 const Analytics = dynamic(() => import("@/components/ui/Analytics"), { ssr: false });
 const VisitPing = dynamic(() => import("@/components/ui/VisitPing"), { ssr: false });
 const Christmas = dynamic(() => import("@/components/fx/Christmas"), { ssr: false });
+const NewYear = dynamic(() => import("@/components/fx/NewYear"), { ssr: false });
 
 export default function DeferredExtras() {
   const [ready, setReady] = useState(false);
@@ -37,6 +38,7 @@ export default function DeferredExtras() {
       <Chatbot />
       <CookieBanner />
       <Christmas />
+      <NewYear />
     </>
   );
 }
